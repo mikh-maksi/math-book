@@ -1,0 +1,34 @@
+---
+sidebar_position: 2
+---
+
+# Прогресії
+
+## Арифметична прогресія
+
+$$
+\begin{aligned}
+d &= a_{n+1}-a_n \\
+a_{n+1} &= a_n+d \\
+a_n &= a_1+(n-1)d \\
+a_n &= a_m+(n-m)d \\
+a_n &= \frac{a_{n-1}+a_{n+1}}{2}, \quad n\ge 2 \\
+S_n &= \frac{n(a_1+a_n)}{2} \\
+S_n &= \frac{n}{2}\bigl(2a_1+(n-1)d\bigr)
+\end{aligned}
+$$
+
+## Геометрична прогресія
+
+$$
+\begin{aligned}
+q &= \frac{b_{n+1}}{b_n}, \quad b_n\ne 0 \\
+b_{n+1} &= b_nq \\
+b_n &= b_1q^{n-1} \\
+b_n &= b_mq^{n-m}, \quad n>m \\
+b_n^2 &= b_{n-1}b_{n+1}, \quad n\ge 2 \\
+S_n &= \frac{b_1(1-q^n)}{1-q}, \quad q\ne 1 \\
+S_n &= nb_1, \quad q=1 \\
+S_\infty &= \frac{b_1}{1-q}, \quad |q|<1
+\end{aligned}
+$$
