@@ -1,0 +1,104 @@
+---
+sidebar_position: 2
+---
+
+# Опис тематики
+$$
+\begin{aligned}
+&\textbf{1. Основні похідні} \\[10pt]
+&(c)'=0,\qquad (x)'=1. \\[8pt]
+&(x^n)'=nx^{n-1}
+\quad \text{там, де степенева функція диференційовна}. \\[8pt]
+&(\sqrt{x})'=\frac{1}{2\sqrt{x}},\quad x>0. \\[8pt]
+&\left(\frac{1}{x}\right)'=-\frac{1}{x^2},\quad x\ne 0. \\[8pt]
+&(e^x)'=e^x,\qquad (a^x)'=a^x\ln a,\quad a>0. \\[8pt]
+&(\ln x)'=\frac{1}{x},\quad x>0. \\[8pt]
+&(\log_a x)'=\frac{1}{x\ln a},\quad x>0,\quad a>0,\quad a\ne 1. \\[8pt]
+&(\sin x)'=\cos x,\qquad (\cos x)'=-\sin x. \\[8pt]
+&(\tan x)'=\frac{1}{\cos^2 x},\qquad
+(\cot x)'=-\frac{1}{\sin^2 x}.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&\textbf{2. Правила диференціювання} \\[10pt]
+&(cu)'=cu'. \\[8pt]
+&(u\pm v)'=u'\pm v'. \\[8pt]
+&(uv)'=u'v+uv'. \\[8pt]
+&\left(\frac{u}{v}\right)'=\frac{u'v-uv'}{v^2},\quad v\ne 0. \\[8pt]
+&\bigl(f(g(x))\bigr)'=f'(g(x))\cdot g'(x). \\[10pt]
+&\text{Приклад застосування правила складеної функції} \\[8pt]
+&\bigl((3x^2+1)^4\bigr)'
+=4(3x^2+1)^3\cdot 6x
+=24x(3x^2+1)^3.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&\textbf{3. Основні невизначені інтеграли} \\[10pt]
+&\int f(x)\,dx=F(x)+C,\quad F'(x)=f(x). \\[8pt]
+&\text{Тут } F(x) \text{ — первісна, а } C \text{ — довільна стала.} \\[10pt]
+&\int c\,dx=cx+C. \\[8pt]
+&\int x^n\,dx=\frac{x^{n+1}}{n+1}+C,\quad n\ne -1. \\[8pt]
+&\int \frac{1}{x}\,dx=\ln|x|+C,\quad x\ne 0. \\[8pt]
+&\int e^x\,dx=e^x+C. \\[8pt]
+&\int a^x\,dx=\frac{a^x}{\ln a}+C,\quad a>0,\quad a\ne 1. \\[8pt]
+&\int \sin x\,dx=-\cos x+C. \\[8pt]
+&\int \cos x\,dx=\sin x+C. \\[8pt]
+&\int \frac{dx}{\cos^2 x}=\tan x+C. \\[8pt]
+&\int \frac{dx}{\sin^2 x}=-\cot x+C.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&\textbf{4. Основні правила інтегрування} \\[10pt]
+&\text{Лінійність} \\[8pt]
+&\int \bigl(af(x)+bg(x)\bigr)\,dx
+=a\int f(x)\,dx+b\int g(x)\,dx. \\[10pt]
+&\text{Заміна змінної} \\[8pt]
+&u=g(x),\qquad du=g'(x)\,dx. \\[8pt]
+&\int f(g(x))g'(x)\,dx
+=\left.F(u)\right|_{u=g(x)}+C,\quad F'(u)=f(u). \\[10pt]
+&\text{Інтегрування частинами} \\[8pt]
+&\int u\,dv=uv-\int v\,du.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&\textbf{5. Визначений інтеграл} \\[10pt]
+&\text{За формулою Ньютона–Лейбніца для неперервної } f \\[4pt]
+&\int_a^b f(x)\,dx
+=\left[F(x)\right]_a^b
+=F(b)-F(a),\quad F'(x)=f(x). \\[10pt]
+&\text{Підставляємо верхню межу і віднімаємо значення на нижній.} \\[10pt]
+&\int_a^a f(x)\,dx=0. \\[8pt]
+&\int_b^a f(x)\,dx=-\int_a^b f(x)\,dx. \\[8pt]
+&\int_a^b f(x)\,dx=\int_a^c f(x)\,dx+\int_c^b f(x)\,dx,
+\quad a\le c\le b. \\[10pt]
+&\text{При заміні змінної змінюємо і межі інтегрування.} \\[8pt]
+&\int_a^b f(g(x))g'(x)\,dx
+=\int_{g(a)}^{g(b)} f(u)\,du.
+\end{aligned}
+$$
+
+$$
+\begin{aligned}
+&\textbf{6. Один вираз у трьох обчисленнях} \\[10pt]
+&\text{Похідна} \\[8pt]
+&\bigl((x-3)^3\bigr)'=3(x-3)^2. \\[10pt]
+&\text{Невизначений інтеграл} \\[8pt]
+&\int (x-3)^2\,dx=\frac{(x-3)^3}{3}+C. \\[10pt]
+&\text{Визначений інтеграл} \\[8pt]
+&\int_1^5 (x-3)^2\,dx
+=\left[\frac{(x-3)^3}{3}\right]_1^5 \\[8pt]
+&\qquad=\frac{(5-3)^3}{3}-\frac{(1-3)^3}{3}
+=\frac{8}{3}-\left(-\frac{8}{3}\right)
+=\frac{16}{3}.
+\end{aligned}
+$$
+
+
