@@ -1,0 +1,201 @@
+---
+sidebar_position: 2
+---
+
+# Тригонометрія
+## Тригонометричні функції гострого кута
+
+У прямокутному трикутнику a — протилежний до кута α катет, b — прилеглий катет, c — гіпотенуза.
+
+$$
+\sin\alpha=\frac{a}{c},\qquad
+\cos\alpha=\frac{b}{c},\qquad
+\tan\alpha=\frac{a}{b},\qquad
+\cot\alpha=\frac{b}{a}
+$$
+
+## Градуси та радіани
+
+$$
+180^\circ=\pi\,\text{рад},\qquad
+1^\circ=\frac{\pi}{180}\,\text{рад},\qquad
+1\,\text{рад}=\left(\frac{180}{\pi}\right)^\circ
+$$
+
+## Значення для основних кутів
+
+$$
+\begin{array}{c|ccccc}
+\alpha & 0^\circ & 30^\circ & 45^\circ & 60^\circ & 90^\circ \\[3pt]
+\alpha\;(\text{рад}) & 0 & \frac{\pi}{6} & \frac{\pi}{4} & \frac{\pi}{3} & \frac{\pi}{2} \\[3pt]\hline
+\sin\alpha & 0 & \frac12 & \frac{\sqrt2}{2} & \frac{\sqrt3}{2} & 1 \\[5pt]
+\cos\alpha & 1 & \frac{\sqrt3}{2} & \frac{\sqrt2}{2} & \frac12 & 0 \\[5pt]
+\tan\alpha & 0 & \frac{\sqrt3}{3} & 1 & \sqrt3 & \text{—} \\[5pt]
+\cot\alpha & \text{—} & \sqrt3 & 1 & \frac{\sqrt3}{3} & 0
+\end{array}
+$$
+
+Риска в таблиці означає, що функція для цього кута не визначена.
+
+## Основні тригонометричні тотожності
+
+Формули з дробами застосовують за умови, що знаменники відмінні від нуля.
+
+$$
+\begin{gathered}
+\sin^2x+\cos^2x=1 \\[6pt]
+\tan x=\frac{\sin x}{\cos x},\qquad
+\cot x=\frac{\cos x}{\sin x} \\[6pt]
+\tan x\cdot\cot x=1 \\[6pt]
+1+\tan^2x=\frac{1}{\cos^2x},\qquad
+1+\cot^2x=\frac{1}{\sin^2x}
+\end{gathered}
+$$
+
+## Парність і періодичність
+
+У формулах періодичності k — ціле число.
+
+$$
+\begin{aligned}
+\sin(-x)&=-\sin x, & \cos(-x)&=\cos x \\[4pt]
+\tan(-x)&=-\tan x, & \cot(-x)&=-\cot x \\[4pt]
+\sin(x+2\pi k)&=\sin x, & \cos(x+2\pi k)&=\cos x \\[4pt]
+\tan(x+\pi k)&=\tan x, & \cot(x+\pi k)&=\cot x
+\end{aligned}
+$$
+
+## Формули зведення
+
+$$
+\begin{aligned}
+\sin\left(\frac{\pi}{2}\pm x\right)&=\cos x, &
+\cos\left(\frac{\pi}{2}\pm x\right)&=\mp\sin x \\[6pt]
+\tan\left(\frac{\pi}{2}\pm x\right)&=\mp\cot x, &
+\cot\left(\frac{\pi}{2}\pm x\right)&=\mp\tan x \\[6pt]
+\sin(\pi\pm x)&=\mp\sin x, &
+\cos(\pi\pm x)&=-\cos x \\[6pt]
+\tan(\pi\pm x)&=\pm\tan x, &
+\cot(\pi\pm x)&=\pm\cot x
+\end{aligned}
+$$
+
+У формулах зі спареними знаками обирають усі верхні або всі нижні знаки одночасно.
+
+## Сума та різниця кутів
+
+$$
+\begin{aligned}
+\sin(\alpha\pm\beta)
+&=\sin\alpha\cos\beta\pm\cos\alpha\sin\beta \\[6pt]
+\cos(\alpha\pm\beta)
+&=\cos\alpha\cos\beta\mp\sin\alpha\sin\beta \\[6pt]
+\tan(\alpha\pm\beta)
+&=\frac{\tan\alpha\pm\tan\beta}{1\mp\tan\alpha\tan\beta}
+\end{aligned}
+$$
+
+## Подвійний кут і пониження степеня
+
+$$
+\begin{gathered}
+\sin 2x=2\sin x\cos x \\[6pt]
+\cos 2x=\cos^2x-\sin^2x=2\cos^2x-1=1-2\sin^2x \\[6pt]
+\tan 2x=\frac{2\tan x}{1-\tan^2x} \\[6pt]
+\sin^2x=\frac{1-\cos 2x}{2},\qquad
+\cos^2x=\frac{1+\cos 2x}{2}
+\end{gathered}
+$$
+
+## Половинний кут
+
+Знак синуса і косинуса обирають за чвертю, у якій лежить половина кута.
+
+$$
+\begin{gathered}
+\sin\frac{x}{2}=\pm\sqrt{\frac{1-\cos x}{2}} \\[6pt]
+\cos\frac{x}{2}=\pm\sqrt{\frac{1+\cos x}{2}} \\[6pt]
+\tan\frac{x}{2}=\frac{\sin x}{1+\cos x}
+=\frac{1-\cos x}{\sin x}
+\end{gathered}
+$$
+
+## Перетворення суми та різниці на добуток
+
+$$
+\begin{aligned}
+\sin\alpha+\sin\beta
+&=2\sin\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2} \\[6pt]
+\sin\alpha-\sin\beta
+&=2\cos\frac{\alpha+\beta}{2}\sin\frac{\alpha-\beta}{2} \\[6pt]
+\cos\alpha+\cos\beta
+&=2\cos\frac{\alpha+\beta}{2}\cos\frac{\alpha-\beta}{2} \\[6pt]
+\cos\alpha-\cos\beta
+&=-2\sin\frac{\alpha+\beta}{2}\sin\frac{\alpha-\beta}{2}
+\end{aligned}
+$$
+
+## Перетворення добутку на суму або різницю
+
+$$
+\begin{aligned}
+\sin\alpha\sin\beta
+&=\frac{\cos(\alpha-\beta)-\cos(\alpha+\beta)}{2} \\[6pt]
+\cos\alpha\cos\beta
+&=\frac{\cos(\alpha-\beta)+\cos(\alpha+\beta)}{2} \\[6pt]
+\sin\alpha\cos\beta
+&=\frac{\sin(\alpha+\beta)+\sin(\alpha-\beta)}{2}
+\end{aligned}
+$$
+
+## Найпростіші тригонометричні рівняння
+
+Усі кути записано в радіанах. У кожній формулі k — ціле число.
+
+$$
+\begin{aligned}
+\sin x=a
+&\quad\Longleftrightarrow\quad
+x=(-1)^k\arcsin a+\pi k,\qquad |a|\le 1 \\[6pt]
+\cos x=a
+&\quad\Longleftrightarrow\quad
+x=\pm\arccos a+2\pi k,\qquad |a|\le 1 \\[6pt]
+\tan x=a
+&\quad\Longleftrightarrow\quad
+x=\arctan a+\pi k,\qquad a\in\mathbb{R} \\[6pt]
+\cot x=a
+&\quad\Longleftrightarrow\quad
+x=\frac{\pi}{2}-\arctan a+\pi k,\qquad a\in\mathbb{R}
+\end{aligned}
+$$
+
+## Формули для довільного трикутника
+
+Сторони a, b, c лежать навпроти кутів α, β, γ відповідно. R — радіус описаного кола, S — площа трикутника.
+
+**Теорема синусів**
+
+$$
+\frac{a}{\sin\alpha}
+=\frac{b}{\sin\beta}
+=\frac{c}{\sin\gamma}
+=2R
+$$
+
+**Теорема косинусів**
+
+$$
+\begin{aligned}
+a^2&=b^2+c^2-2bc\cos\alpha \\[4pt]
+b^2&=a^2+c^2-2ac\cos\beta \\[4pt]
+c^2&=a^2+b^2-2ab\cos\gamma
+\end{aligned}
+$$
+
+**Площа за двома сторонами та кутом між ними**
+
+$$
+S=\frac12bc\sin\alpha
+=\frac12ac\sin\beta
+=\frac12ab\sin\gamma
+$$
